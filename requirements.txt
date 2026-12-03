@@ -1,0 +1,83 @@
+Project Requirements
+====================
+
+Project: SPM Practical
+Subject: Software Project Management
+Tool: GitHub
+
+1. Purpose and scope
+--------------------
+
+The project is a practical learning repository for managing software work with
+GitHub. The stated learning goals are repository management, issues,
+milestones, branches, and commits. The repository also lists a user-login
+feature as in progress. This document records the requirements supported by
+the available project information; it does not assume that a working login
+application already exists.
+
+In scope:
+- Demonstrating the use of GitHub to organize and track project work.
+- Recording and tracking the user-login feature.
+- Keeping project requirements and decisions documented in the repository.
+
+Out of scope until stakeholders confirm otherwise:
+- A particular application platform, implementation, or deployment.
+- Specific login, registration, password-reset, or user-role behavior.
+
+2. Stakeholders and consultation
+--------------------------------
+
+| Stakeholder | Interest / role |
+|-------------|-----------------|
+| Student / project maintainer | Maintains the repository and demonstrates the practical work. |
+| Course instructor | Confirms the learning outcomes and assesses the practical work. |
+| Contributors / repository users | Need clear instructions for following and contributing to the work. |
+
+No stakeholder meeting notes or confirmed decisions were present in the
+repository when this analysis was prepared. The following points should be
+discussed with the stakeholders before treating the related assumptions as
+approved:
+- Does the practical require only demonstrating GitHub project-management
+  workflows, or is a functioning login application also expected?
+- What login behavior and acceptance criteria are required, if implementation
+  is in scope?
+- Which GitHub artifacts (issues, milestones, branches, commits, or pull
+  requests) must be demonstrated for assessment?
+- Who approves requirement changes and confirms completion?
+
+3. Requirements
+---------------
+
+Priority: Must = required for the stated project purpose; To confirm = requires
+stakeholder clarification.
+
+| ID | Type | Priority | Requirement | Acceptance criteria |
+|----|------|----------|-------------|---------------------|
+| FR-01 | Functional | Must | The project shall use GitHub to organize and track practical project work through issues, milestones, branches, and commits. | Project work can be traced through the relevant GitHub artifacts, and the repository demonstrates use of each listed workflow. |
+| FR-02 | Functional | Must | The project shall maintain a record of its purpose and project details. | A reader can identify the project name, subject, tool, and learning purpose from repository documentation. |
+| FR-03 | Functional | Must | The user-login feature shall be recorded and its progress tracked. | The feature is represented in project tracking, and its status is kept current. |
+| FR-04 | Functional | To confirm | If login implementation is required, the system shall allow an intended user to authenticate. | Stakeholders define the user types, authentication behavior, failure behavior, and testable acceptance criteria before implementation is accepted. |
+| NFR-01 | Documentation | Must | Project information and requirements shall be readable and maintainable in the repository. | Requirements are available as a version-controlled text document with clear headings and uniquely identified requirements. |
+
+4. Assumptions, constraints, and open items
+-------------------------------------------
+
+- GitHub is the project-management tool, as stated in the project details.
+- The repository describes a learning practical, not a fully specified
+  production application.
+- Login is the only feature currently named in the repository; its detailed
+  behavior and implementation scope are unspecified.
+- FR-04 remains provisional until stakeholders clarify whether application
+  development is part of the practical.
+- Stakeholder approval, assessment evidence, and login acceptance criteria
+  remain open.
+
+5. Change and approval
+----------------------
+
+Review this document with the student/project maintainer and course instructor.
+Record agreed changes in version control and update the applicable GitHub issue
+or milestone. Requirements marked "To confirm" become approved only after the
+stakeholders agree on their scope and acceptance criteria.
+
+Sources: README.md, project-details.txt, and login-feature.txt.
