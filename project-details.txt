@@ -1,0 +1,5 @@
+Project Name: SPM Practical
+Subject: Software Project Management
+Tool: GitHub
+Purpose: Learning repository management,
+issues, milestones, branches and commits.
